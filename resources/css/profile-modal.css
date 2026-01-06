@@ -1,0 +1,59 @@
+/* MODAL BASE */
+.profile-modal {
+    transition: all 0.4s ease;
+}
+
+/* FOTO */
+.profile-img-wrapper {
+    display: inline-block;
+    padding: 6px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+    animation: glow 3s infinite alternate;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    background: #fff;
+}
+
+/* GLOW ANIMATION */
+@keyframes glow {
+    from { box-shadow: 0 0 10px rgba(13,110,253,0.5); }
+    to   { box-shadow: 0 0 25px rgba(102,16,242,0.8); }
+}
+
+/* BIO */
+.profile-bio {
+    font-size: 0.95rem;
+    color: #6c757d;
+}
+
+/* INFO */
+.profile-info p {
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+/* DARK MODE */
+.profile-modal.dark {
+    background: #121212;
+    color: #fff;
+}
+
+.profile-modal.dark .modal-header,
+.profile-modal.dark .modal-body {
+    background: #121212;
+}
+
+.profile-modal.dark .text-muted,
+.profile-modal.dark .profile-bio {
+    color: #b5b5b5 !important;
+}
+
+.profile-modal.dark .profile-info p {
+    color: #eaeaea;
+}
